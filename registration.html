@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационная регистрация на Тех.Среду 2027.">
+  <meta name="theme-color" content="#0c0a13">
+  <title>Регистрация — Тех.Среда 2027</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="registration.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="star" aria-hidden="true">✦</span><span>Тех.Среда</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="program.html">Программа</a></li>
+          <li><a href="speakers.html">Спикеры</a></li>
+          <li><a href="registration.html" aria-current="page">Регистрация</a></li>
+          <li><a href="cart.php">Корзина</a></li>
+        </ul>
+      </nav>
+      <address class="header-location"><span aria-hidden="true">◈</span> Москва</address>
+    </div>
+  </header>
+  <main id="content">
+    <section class="wrap page-intro" aria-labelledby="registration-title">
+      <p class="eyebrow">Тех.Среда 2027</p>
+      <h1 id="registration-title">Регистрация</h1>
+      <p>Выберите, в какие дни хотите посетить конференцию.</p>
+    </section>
+    <div class="wrap section registration-grid">
+      <section class="form-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Заявка на участие</h2>
+        <p id="demo-note">Укажи имя, email и дни участия.</p>
+        <noscript><p>Для демонстрации отправки включите JavaScript в браузере.</p></noscript>
+        <form id="registration-form" aria-describedby="demo-note" hidden>
+          <label for="name">Имя и фамилия</label>
+          <input id="name" name="name" autocomplete="name" placeholder="Например, Анна Иванова" maxlength="100" required>
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254" required>
+          <label for="attendance">Дни участия</label>
+          <select id="attendance" name="attendance" required>
+            <option value="">Выберите дни</option>
+            <option value="both">18 и 19 июня · оба дня</option>
+            <option value="friday">18 июня · доклады</option>
+            <option value="saturday">19 июня · практикумы</option>
+          </select>
+          <p id="registration-error" role="alert" hidden></p>
+          <button class="button primary" type="submit">Отправить заявку</button>
+        </form>
+        <div id="confirmation" class="confirmation" hidden>
+          <h3 tabindex="-1">Заявка на участие сохранена</h3>
+          <p id="confirmation-details"></p>
+          <button class="button secondary" type="button" id="new-registration">Заполнить ещё раз</button>
+        </div>
+      </section>
+      <aside class="event-panel" aria-labelledby="details-title">
+        <h2 id="details-title">Детали события</h2>
+        <dl>
+          <div><dt>Когда</dt><dd>18–19 июня 2027</dd></div>
+          <div><dt>Где</dt><dd>Москва</dd></div>
+          <div><dt>Формат</dt><dd>Очные доклады и практикумы</dd></div>
+        </dl>
+        <a class="text-link" href="program.html">Посмотреть расписание</a>
+        <div style="margin-top: 1rem;">
+  <iframe
+    title="Карта Москвы — Красная площадь"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=37.6140%2C55.7505%2C37.6270%2C55.7575&amp;layer=mapnik&amp;marker=55.7540%2C37.6204"
+    height="260"
+    loading="lazy"
+    style="display: block; width: 100%; border: 0; border-radius: 0.6rem;"
+  ></iframe>
+</div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="index.html"><span class="star" aria-hidden="true">✦</span><span>Тех.Среда</span></a>
+      </div>
+      <nav class="site-nav" aria-label="Меню в подвале">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="program.html">Программа</a></li>
+          <li><a href="speakers.html">Спикеры</a></li>
+          <li><a href="registration.html">Регистрация</a></li>
+        </ul>
+      </nav>
+      <address>Москва · 18–19 июня 2027</address>
+    </div>
+  </footer>
+</body>
+</html>

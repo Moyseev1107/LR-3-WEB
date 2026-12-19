@@ -1,0 +1,11 @@
+/db.php
+.env
+.env.*
+!.env.example
+.vscode/
+*.log
+*.bak
+*.sql.gz
+/cache/
+/uploads/
+/backups/

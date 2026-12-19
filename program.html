@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Расписание докладов и практикумов Тех.Среды 2027.">
+  <meta name="theme-color" content="#0c0a13">
+  <title>Программа — Тех.Среда 2027</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="program-search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="star" aria-hidden="true">✦</span><span>Тех.Среда</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="program.html" aria-current="page">Программа</a></li>
+          <li><a href="speakers.html">Спикеры</a></li>
+          <li><a href="registration.html">Регистрация</a></li>
+          <li><a href="cart.php">Корзина</a></li>
+        </ul>
+      </nav>
+      <address class="header-location"><span aria-hidden="true">◈</span> Москва</address>
+    </div>
+  </header>
+  <main id="content">
+    <section class="wrap page-intro" aria-labelledby="program-title">
+      <p class="eyebrow">18–19 июня 2027 · Москва</p>
+      <h1 id="program-title">Программа</h1>
+      <p>Доклады в пятницу, практикумы в субботу. Время московское.</p>
+      <nav class="actions day-links" aria-label="Дни конференции">
+        <a class="button secondary" href="#day-one">18 июня</a>
+        <a class="button secondary" href="#day-two">19 июня</a>
+      </nav>
+      <div class="form-panel" style="margin-top: 1rem; max-width: 32rem;">
+        <form id="program-search" method="get" action="search.php">
+          <label for="program-query">Поиск по программе</label>
+          <input id="program-query" name="q" type="search" maxlength="100"
+            placeholder="Например, трассировка" required>
+          <button class="button primary" type="submit">Найти</button>
+        </form>
+
+        <p id="program-search-status" role="status"></p>
+        <ul id="program-search-results" hidden></ul>
+      </div>
+    </section>
+    <section class="wrap section schedule" id="day-one" aria-labelledby="friday">
+      <h2 id="friday"><time datetime="2027-06-18">18 июня</time><span>Пятница</span></h2>
+      <ol class="talk-list">
+        <li id="engineering" class="talk">
+          <time class="talk-time" datetime="10:00">10:00</time>
+          <article>
+            <p class="tag">Разработка · Доклад</p>
+            <h3>
+              <a class="text-link" href="item.php?alias=observability">
+                Наблюдаемость без лишнего шума
+              </a>
+            </h3>
+            <p>Какие метрики помогают искать причины сбоев и когда стоит пересматривать правила оповещений.</p>
+            <a class="text-link" href="speakers.html#ilya">Илья Соколов</a>
+          </article>
+        </li>
+        <li id="ai" class="talk">
+          <time class="talk-time" datetime="11:30">11:30</time>
+          <article>
+            <p class="tag">ИИ · Доклад</p>
+            <h3>
+              <a class="text-link" href="item.php?alias=ai-quality">
+                Как проверить качество ИИ-функции
+              </a>
+            </h3>
+            <p>Собираем набор примеров, сравниваем версии и разбираем ошибки до релиза.</p>
+            <a class="text-link" href="speakers.html#anna">Анна Белова</a>
+          </article>
+        </li>
+        <li id="design" class="talk">
+          <time class="talk-time" datetime="14:00">14:00</time>
+          <article>
+            <p class="tag">Дизайн · Доклад</p>
+            <h3>
+              <a class="text-link" href="item.php?alias=accessible-components">
+                Доступность с первого компонента
+              </a>
+            </h3>
+            <p>Разбираем клавиатурную навигацию, состояния фокуса и читаемость на примерах интерфейсов.</p>
+            <a class="text-link" href="speakers.html#maria">Мария Орлова</a>
+          </article>
+        </li>
+      </ol>
+    </section>
+    <section class="wrap section schedule" id="day-two" aria-labelledby="saturday">
+      <h2 id="saturday"><time datetime="2027-06-19">19 июня</time><span>Суббота</span></h2>
+      <ol class="talk-list">
+        <li class="talk">
+          <time class="talk-time" datetime="10:00">10:00</time>
+          <article>
+            <p class="tag">Разработка · Практикум</p>
+            <h3>
+              <a class="text-link" href="item.php?alias=incident-workshop">
+                Разбор инцидента по следам запроса
+              </a>
+            </h3>
+            <p>Восстанавливаем цепочку событий по логам и трассировке, затем составляем план исправлений.</p>
+            <a class="text-link" href="speakers.html#denis">Денис Ким</a>
+          </article>
+        </li>
+        <li class="talk">
+          <time class="talk-time" datetime="11:30">11:30</time>
+          <article>
+            <p class="tag">ИИ · Практикум</p>
+            <h3>
+              <a class="text-link" href="item.php?alias=document-search">
+                От прототипа к поиску по документам
+              </a>
+            </h3>
+            <p>Проверяем, какие документы находит поисковая система, и улучшаем ответы на сложные запросы.</p>
+            <a class="text-link" href="speakers.html#anna">Анна Белова</a>
+          </article>
+        </li>
+        <li class="talk">
+          <time class="talk-time" datetime="14:00">14:00</time>
+          <article>
+            <p class="tag">Дизайн · Практикум</p>
+             <h3>
+              <a class="text-link" href="item.php?alias=interface-audit">
+                Аудит интерфейса за один час
+              </a>
+            </h3>
+            <p>Находим препятствия для пользователя и определяем, какие исправления дадут больше всего пользы.</p>
+            <a class="text-link" href="speakers.html#maria">Мария Орлова</a>
+          </article>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="index.html"><span class="star" aria-hidden="true">✦</span><span>Тех.Среда</span></a>
+      </div>
+      <nav class="site-nav" aria-label="Меню в подвале">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="program.html">Программа</a></li>
+          <li><a href="speakers.html">Спикеры</a></li>
+          <li><a href="registration.html">Регистрация</a></li>
+        </ul>
+      </nav>
+      <address>Москва · 18–19 июня 2027</address>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^search/?$ search.php [L]
+RewriteRule ^actions/?$ actions.php [L]
+RewriteRule ^feedback/?$ feedback.php [L]
+RewriteRule ^profile/?$ profile.php [L]
+RewriteRule ^(register|login|logout)/?$ auth.php?operation=$1 [L]
